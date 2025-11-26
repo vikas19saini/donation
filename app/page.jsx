@@ -98,10 +98,10 @@ export default function CrowdfundPage() {
               {babyInfo.description}
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600">
-              <div className="flex items-center gap-2">
+              {/* <div className="flex items-center gap-2">
                 <Calendar size={18} className="text-rose-500" />
                 <span>Expected: {babyInfo.expectedDate}</span>
-              </div>
+              </div> */}
               <div className="flex items-center gap-2">
                 <Activity size={18} className="text-rose-500" />
                 <span>Condition: {babyInfo.condition}</span>
