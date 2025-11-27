@@ -9,7 +9,7 @@ export const mockData = {
 
   fundraising: {
     goalAmount: 500000,
-    currentAmount: 0,
+    currentAmount: 500,
   },
 
   upiDetails: {
@@ -54,12 +54,12 @@ export const mockData = {
   ],
 
   donors: [
-    /*{
-      name: "Anonymous",
-      amount: 50000,
-      date: "3 weeks ago",
+    {
+      name: "Mr Hardik Purohit",
+      amount: 500,
+      date: "Today 8:59 PM",
       message: "Keep faith. Miracles happen.",
-    },*/
+    },
   ],
 
   aboutCHD: {
